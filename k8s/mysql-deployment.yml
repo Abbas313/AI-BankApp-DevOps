@@ -31,7 +31,7 @@ spec:
             - name: MYSQL_ROOT_PASSWORD
               valueFrom:
                 secretKeyRef:
-                  name: bankapp-secrets
+                  name: bankapp-secret
                   key: MYSQL_ROOT_PASSWORD
           volumeMounts:
             - name: mysql-storage

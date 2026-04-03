@@ -26,4 +26,4 @@ spec:
           - configMapRef:
              name: bankapp-configmap
           - secretRef:
-             name: bankapp-secrets
+             name: bankapp-secret
